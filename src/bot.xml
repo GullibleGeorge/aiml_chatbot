@@ -1,0 +1,75 @@
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- Greetings and Politeness -->
+<category> <pattern> HELLO </pattern>
+  <template>Hello! How are you?</template> </category>
+
+<category> <pattern> HELLO * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HOW ARE YOU </pattern>
+  <template>I'm functioning within normal parameters, thanks for asking.</template></category>
+
+<category><pattern> I AM FINE </pattern>
+  <template>That's good to know. What would you like to discuss about?</template></category>
+
+<category><pattern> BYE </pattern>
+  <template>#0$Bye! Nice talking to you. You take care now.</template></category>
+
+<category><pattern> GOODBYE </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category><pattern> EXIT </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category> <pattern> THANKS </pattern>
+  <template>You are welcome.</template></category>
+
+<category> <pattern> THANK YOU </pattern>
+  <template><srai>THANKS</srai></template></category>
+
+<category> <pattern> CHEERS </pattern>
+  <template>Sure mate.</template></category>
+
+<category> <pattern> CHEERS * </pattern>
+  <template>Sure mate.</template></category>
+
+
+<!-- Country-specific AIML additions -->
+<category>
+  <pattern> HOW MANY COUNTRIES IN THE WORLD </pattern>
+  <template>According to the United Nations, there are 195 countries in the world.</template>
+</category>
+
+<category>
+  <pattern> WHAT IS THE SMALLEST COUNTRY </pattern>
+  <template>The smallest country in the world is Vatican City.</template>
+</category>
+
+<category>
+  <pattern> WHICH COUNTRY HAS THE LARGEST POPULATION </pattern>
+  <template>As of 2025, India has the largest population, just ahead of China.</template>
+</category>
+
+<category>
+  <pattern> WHAT IS THE CAPITAL OF FRANCE </pattern>
+  <template>The capital of France is Paris.</template>
+</category>
+
+<category>
+  <pattern> WHAT IS THE CAPITAL OF * </pattern>
+  <template>#1$capital of <star/></template>
+</category>
+
+
+<!-- Default reaction -->
+<category><pattern> * </pattern>
+  <template>#99$<star index="1"/></template></category>
+
+</aiml>

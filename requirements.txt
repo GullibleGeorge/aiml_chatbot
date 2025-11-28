@@ -1,0 +1,10 @@
+aiml
+wikipedia
+pandas
+scikit-learn
+nltk
+pyttsx3
+torch
+torchvision
+pillow
+tk

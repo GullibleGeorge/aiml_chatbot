@@ -1,0 +1,22 @@
+# .gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv/
+*.env
+
+# Data models
+*.pt
+
+# OS-specific
+.DS_Store
+
+# JetBrains / VSCode
+.idea/
+.vscode/
